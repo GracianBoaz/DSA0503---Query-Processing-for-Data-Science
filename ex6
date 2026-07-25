@@ -1,5 +1,0 @@
-plt.scatter(filtered["Volume"], filtered["Close"])
-plt.xlabel("Volume")
-plt.ylabel("Closing Price")
-plt.title("Volume vs Closing Price")
-plt.show()
